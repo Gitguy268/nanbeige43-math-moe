@@ -1,0 +1,12 @@
+Nanbeige4.3-3B Math MoE 4-bit
+
+Derived from Nanbeige/Nanbeige4.3-3B by Nanbeige LLM Lab and
+alfiwillianz/Nanbeige4.3-3B-Abliterated (Apache License 2.0).
+Source revision 9bd929b39cb34d1a4f378387bad1b23039c56b2e.
+Changes by Gitguy268: quantized the backbone for MLX, added and trained
+two sparse residual layers, and changed model configuration and packaging.
+Tokenizer files retain their upstream content.
+
+Training used examples from OpenAI's GSM8K training set (MIT).
+https://github.com/openai/grade-school-math
+The dataset is not included in this distribution.
